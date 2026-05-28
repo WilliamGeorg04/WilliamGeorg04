@@ -1,4 +1,13 @@
-## Hi there 👋
+## Olá!
+
+<p align="center">
+  Me chamo William Georg e neste repositório compartilho meus estudos<br>
+  Atualmente curso <b>Programação Full Stack</b> no <b>Senai</b> <b>e curso técnico de T.I. na Alcides Maya Escola Técnica. <br>Servi ao Exército Brasileiro como soldado e auxiliava no setor de informática.
+</p>
+
+</p>
+
+
 
 <!--
 **WilliamGeorg04/WilliamGeorg04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
