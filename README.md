@@ -7,7 +7,12 @@
 
 </p>
 
+## 📫 Contato
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/william-georg-19442a268?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
 
 <!--
 **WilliamGeorg04/WilliamGeorg04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
